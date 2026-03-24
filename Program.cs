@@ -9,13 +9,13 @@ class StoogeSortLab
 
     static void Main()
     {
-        int[] sizes = GenerateSizes(100, 10000, 50); // Генерируем размеры от 100 до 10 000 [cite: 7]
+        int[] sizes = GenerateSizes(100, 10000, 50); 
         PrepareDataFiles(sizes);
 
         Console.WriteLine("Размер;Время(мс);Итерации");
         foreach (int size in sizes)
         {
-            int[] array = ReadDataFromFile(size); // Считывание данных перед выполнением [cite: 8]
+            int[] array = ReadDataFromFile(size); 
 
             iterations = 0;
             Stopwatch sw = Stopwatch.StartNew();
@@ -30,7 +30,7 @@ class StoogeSortLab
 
     static void StoogeSort(int[] L, int i, int j)
     {
-        iterations++; // Считаем количество вызовов/итераций [cite: 11]
+        iterations++; 
         if (L[i] > L[j])
         {
             (L[i], L[j]) = (L[j], L[i]);
